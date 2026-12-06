@@ -22,3 +22,4 @@
 ### Connect
 * **LinkedIn:** [Ezra Val Okere](https://www.linkedin.com/in/ezra-val-okere-1a84b4273?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 * **GitHub:** [@MichaelOkere30](https://github.com/MichaelOkere30)
+* **Email:** michaelokere03@gmail.com
